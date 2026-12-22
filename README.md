@@ -47,7 +47,7 @@ random-user-api/
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/skkhokhar787/random-user-api.git
+git clone https://github.com/skkhokhar787/Random-User.git
 cd random-user-api
 ```
 
